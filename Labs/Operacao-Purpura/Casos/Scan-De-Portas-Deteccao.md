@@ -65,6 +65,14 @@ Dentro da ação Add to Triggered Alerts, defini a severidade do alerta como Med
 <img width="1913" height="991" alt="image" src="https://github.com/user-attachments/assets/e63e264f-e4ea-41fc-b787-5c4d3ef15f7b" />
 
 
+### 5. Disparo automático validado
+
+Com o agendamento rodando a cada minuto, o alerta disparou sozinho, sem precisar rodar a busca na mão. A confirmação apareceu em Activity > Triggered Alerts, com o alerta [T1046] - Possible Port Scan Detected (pfsense), tipo Scheduled, severidade Medium e modo Per Result.
+
+<img width="1912" height="1040" alt="image" src="https://github.com/user-attachments/assets/5cc12412-27cf-45d0-a066-9538c6055eac" />
+
+
+
 
 ## Referências
 
